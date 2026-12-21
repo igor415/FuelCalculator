@@ -84,7 +84,7 @@ This Privacy Policy may be updated from time to time. Changes will be published 
 If you have any questions regarding this Privacy Policy, please contact:
 
 **Igor Varivoda**  
-**Email:** YOUR_CONTACT_EMAIL
+**Email:** igor.varivodaa@gmail.com
 
 ---
 
